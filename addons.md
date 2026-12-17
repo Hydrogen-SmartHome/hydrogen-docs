@@ -21,6 +21,7 @@
 | Package | What to provide | What to expect |
 | --- | --- | --- |
 | Bambu Lab | Printer address, serial number, LAN access code and optional name | Read-only progress and temperatures. Verify the address before the first connection, which pins the printer certificate. |
+| Home Assistant | Server URL, long-lived access token and optional entity filter | Import rooms and devices and control supported entities. |
 | Jellyfin | Server URL and API key | Start playback on a remote-controllable client to see a player. |
 | Audiobookshelf | Server URL and listener's token | Most recently updated unfinished book and progress percentage. |
 | Apple Home & Siri | A dedicated token from **Settings → Account**, optionally a comma-separated list of entity IDs | Install Node.js 22 and run `npm ci` in the installed HomeKit folder. Follow the [package instructions](https://github.com/Hydrogen-SmartHome/hydrogen-addons) to pair. |
